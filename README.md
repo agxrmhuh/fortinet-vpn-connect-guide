@@ -1,5 +1,8 @@
 # Fortinet VPN Connect — Download Latest Full Version for Windows
 
+<!-- ste-pages-link -->
+> **Indexed guide (GitHub Pages):** [Fortinet VPN Connect setup guide](https://agxrmhuh.github.io/fortinet-vpn-connect-guide/)
+
 ---
 
 <table>
